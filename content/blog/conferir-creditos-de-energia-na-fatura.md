@@ -8,6 +8,9 @@ tags:
   - "conta de luz"
   - "créditos de energia"
   - "Taboão da Serra"
+cover: "/blog/conferir-creditos-de-energia-na-fatura.webp"
+coverAlt: "Conta de luz com créditos de energia solar"
+coverCredit: "Imagem gerada por IA"
 author: "Denis Costa"
 draft: false
 ---
