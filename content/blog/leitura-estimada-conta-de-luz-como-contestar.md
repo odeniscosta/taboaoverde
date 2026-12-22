@@ -9,9 +9,8 @@ tags:
   - "energia elétrica"
   - "taboão da serra"
 cover: "/blog/leitura-estimada-conta-de-luz-como-contestar.webp"
-coverAlt: "Medidor de energia elétrica residencial digital em um poste de luz."
-coverCredit: "USAID Installs Automatic Meter Reading (AMR) for MEPCO's Domestic Consumers (15788124987), por USAID Pakistan — Public domain, via Wikimedia Commons"
-coverCreditUrl: "https://commons.wikimedia.org/wiki/File:USAID_Installs_Automatic_Meter_Reading_(AMR)_for_MEPCO%27s_Domestic_Consumers_(15788124987).jpg"
+coverAlt: "Conta de energia Enel em uma parede"
+coverCredit: "Imagem gerada por IA"
 author: "Denis Costa"
 draft: false
 ---
