@@ -7,6 +7,9 @@ tags:
   - "ar-condicionado inverter"
   - "economia de energia"
   - "taboao da serra"
+cover: "/blog/ar-condicionado-inverter-economia.webp"
+coverAlt: "Ar-Condicionado Inverter na parede"
+coverCredit: "Imagem gerada por IA"
 author: "Denis Costa"
 draft: false
 ---
